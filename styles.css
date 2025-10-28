@@ -1,0 +1,179 @@
+:root {
+    --nextbase-blue: #00457C;
+    --nextbase-dark: #1A1A1A;
+    --nextbase-light-gray: #F0F2F5;
+    --nextbase-accent: #FF5A5F; 
+    --font-family: 'Roboto', sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--nextbase-light-gray);
+    color: var(--nextbase-dark);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    max-width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: var(--nextbase-blue);
+    font-size: 2em;
+    font-weight: 700;
+    margin: 0;
+}
+
+h2 {
+    color: var(--nextbase-dark);
+    font-size: 1.5em;
+    margin-top: 0;
+}
+
+.card {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+button {
+    background-color: var(--nextbase-blue);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #003662;
+}
+
+.cta-button {
+    background-color: var(--nextbase-accent);
+}
+
+.cta-button:hover {
+    background-color: #e54b50;
+}
+
+#error-message {
+    color: var(--nextbase-accent);
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: 700;
+    display: block;
+    margin-bottom: 5px;
+}
+
+#booking-confirmation {
+    background-color: #e6ffec;
+    color: #006400;
+    border: 1px solid #aaffb8;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    .container {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 1.5em;
+    }
+    h2 {
+        font-size: 1.2em;
+    }
+}
+/* Add to your existing styles.css */
+.card {
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 20px;
+}
+
+#slot-generator-form .form-group {
+    margin-bottom: 20px;
+}
+
+#slot-generator-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+#slot-confirmation {
+    background-color: #e6ffec;
+    color: #006400;
+    border: 1px solid #aaffb8;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: 700;
+    text-align: center;
+}

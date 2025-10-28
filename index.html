@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nextbase CES 2026 Car Booking</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="logo.png?text=Nextbase+Logo" width="80px" height="auto" alt="Nextbase Logo" class="logo">
+            <h1>CES 2026 Private Ride Booking</h1>
+        </header>
+
+        <main>
+            <section id="invitation-section" class="card active">
+                <h2>Enter Your Invitation Code</h2>
+                <form id="invitation-form">
+                    <input type="text" id="invitation-code" placeholder="Your code here" required>
+                    <button type="submit">Continue</button>
+                    <p id="error-message" class="hidden">Invalid code. Please try again.</p>
+                </form>
+            </section>
+
+            <section id="slot-generator" class="card">
+    <h2>Generate New Ride Slot</h2>
+    <form id="slot-generator-form">
+        <div class="form-group">
+            <label for="slot-date">Date:</label>
+            <input type="date" id="slot-date" name="slot-date" required>
+        </div>
+
+        <div class="form-group">
+            <label for="slot-time">Time:</label>
+            <input type="time" id="slot-time" name="slot-time" required>
+        </div>
+
+        <div class="form-group">
+            <label for="slot-capacity">Capacity (pax):</label>
+            <input type="number" id="slot-capacity" name="slot-capacity" min="1" required>
+        </div>
+
+        <button type="submit">Create New Slot</button>
+    </form>
+    <div id="slot-confirmation" class="hidden">
+        <p>✅ **New time slot created!** It is now available for booking.</p>
+    </div>
+</section>
+
+            <section id="booking-section" class="card hidden">
+                <h2>Book Your Ride</h2>
+                <form id="booking-form">
+                    <div class="form-group">
+                        <label for="pax-count">Number of People:</label>
+                        <select id="pax-count" name="pax-count">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time-slot">Choose an Available Time Slot:</label>
+                        <select id="time-slot" name="time-slot" required>
+                            <option value="">Select a time...</option>
+                            <option value="2026-01-08T09:00">Jan 8, 9:00 AM</option>
+                            <option value="2026-01-08T10:30">Jan 8, 10:30 AM</option>
+                            <option value="2026-01-09T11:00">Jan 9, 11:00 AM</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="cta-button">Confirm Booking</button>
+                </form>
+                <div id="booking-confirmation" class="hidden">
+                    <p>✅ **Booking Confirmed!** You'll receive a confirmation email shortly.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
